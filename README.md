@@ -37,19 +37,19 @@ A Full Stack **Hospital Managemet System** built with **Java Spring Boot** (back
 
 ## Screenshot
 - **Homepage :**
-   ![homepage] (Screenshots/HomePage.png)
+   ![homepage](Screenshots/HomePage.png)
 
 - **Doctor List Page :**
-   ![doctorlistpage] (Screenshots/DoctorList.png)
+   ![doctorlistpage](Screenshots/DoctorList.png)
   
 - **Patient List Page :**
-   ![patientlistpage] (Screenshots/PatientList.png)
+   ![patientlistpage](Screenshots/PatientList.png)
   
 - **Appointment List Page :**
-    ![appointmentlistpage] (Screenshots/AppointmentList.png)
+    ![appointmentlistpage](Screenshots/AppointmentList.png)
   
 - **Book Appointment Form Page :**
-    ![bookappointmentpage] (Screenshots/BookAppointment.png)
+    ![bookappointmentpage](Screenshots/BookAppointment.png)
 
 
 
