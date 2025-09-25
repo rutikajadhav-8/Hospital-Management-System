@@ -33,6 +33,8 @@ A Full Stack **Hospital Managemet System** built with **Java Spring Boot** (back
 - STS (Spring Tool Suite) for backend  
 - VS Code for frontend  
 
+---
+
 ## Screenshot
 - **Homepage :**
    ![homepage] (Screenshots/HomePage.png)
